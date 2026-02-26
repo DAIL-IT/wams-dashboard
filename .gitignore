@@ -1,0 +1,67 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Sanic cache or temp files (optional, depending on your use)
+sanic.log
+*.log
+.cache/
+tmp/
+*.pid
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Virtual environments
+wams_venv/
+venv/
+env/
+.venv/
+ENV/
+Pipfile.lock
+
+# VSCode or PyCharm project files
+.vscode/
+.idea/
+
+# Testing / Coverage
+.coverage
+.tox/
+.pytest_cache/
+.cache/
+
+# mypy / other linters
+.mypy_cache/
+.dmypy.json
+.pyre/
+
+# Environment files
+.env
+.env.*
+
+# Local database / media / uploads (if any)
+*.sqlite3
+media/
+uploads/
+previews/
+
+# Node (if frontend or docs use it)
+node_modules/
+npm-debug.log
+
+# MacOS & Linux junk
+.DS_Store
+Thumbs.db
+
+
