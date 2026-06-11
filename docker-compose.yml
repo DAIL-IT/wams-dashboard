@@ -8,7 +8,6 @@ services:
             - '27017:27017'
         volumes:
             - mongo-data:/data/db
-        command: ['mongod', '--replSet', 'rs0', '--bind_ip_all']
 
     redis-stack:
         image: redis/redis-stack:latest

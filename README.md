@@ -95,7 +95,7 @@ docker-compose up -d
 
 ## 🔑 Environment Variables
 
-The backend requires the following environment variables in a `.env` file within the `server` directory:
+The backend requires the following environment variables in a `.env.development` file within the `server` directory:
 
 ```env
 PORT=8000
